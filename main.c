@@ -2,6 +2,6 @@
 
 int mian(int argv, char* argc[])
 {
-	printf("Test git \r\n");
+	printf("Test git -by Loop\r\n");
 	return 0;
 }
