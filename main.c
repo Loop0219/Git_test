@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int mian(int argc, char* argc[])
+int mian(int argv, char* argc[])
 {
 	printf("Test git \r\n");
 	return 0;
